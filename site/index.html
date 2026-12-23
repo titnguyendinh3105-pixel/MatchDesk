@@ -7,7 +7,7 @@
 :root{color-scheme:dark;--bg:#0c111b;--panel:#151e2d;--line:#2a3547;--text:#edf3fb;--sub:#aab7ca;--accent:#6ee7b7;--blue:#79b8ff;--warn:#f6c478}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:18px 16px 80px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}h1{margin:0;font-size:26px;letter-spacing:-1px}h2{font-size:18px;margin:14px 0 10px}h3{font-size:15px;margin:0}small,.muted{color:var(--sub);font-size:12px}button,select,input{font:inherit;color:var(--text);background:#1d2a3e;border:1px solid var(--line);border-radius:9px;padding:10px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent)}button.active{background:var(--accent);color:#10251f;border-color:var(--accent);font-weight:700}button:disabled{opacity:.5;cursor:default}.panel{padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--panel);margin-bottom:12px}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.between{justify-content:space-between}.tabs button{flex:1}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:12px}.calendar button{min-width:0;padding:8px 2px;min-height:56px;display:grid;place-items:center;gap:2px}.calendar button.active small{color:#15382e}.calendar button.out{opacity:.48}.weekday{text-align:center;color:var(--sub);font-size:11px;padding:3px}.count{font-size:11px;color:var(--accent)}.group{margin:16px 0}.grouphead{display:flex;align-items:center;gap:10px;color:var(--sub);font-size:13px;margin:10px 0}.time{font-size:20px;font-weight:750;color:var(--text);font-variant-numeric:tabular-nums}.match{border:1px solid var(--line);border-radius:11px;padding:12px;background:var(--panel);margin:7px 0}.league{font-size:12px;color:var(--blue);display:flex;align-items:center;justify-content:space-between;gap:8px}.teams{margin-top:8px;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;font-weight:650}.teams span:last-child{text-align:right}.vs{font-size:11px;color:var(--sub)}.state{color:var(--warn);font-size:11px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{border:1px solid var(--line);border-radius:10px;padding:10px}.stat b{display:block;font-size:22px}.notice{font-size:13px;line-height:1.6;color:var(--warn)}.coverage{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.coverage article{border:1px solid var(--line);padding:12px;border-radius:10px}.ok{color:var(--accent)}.warning{color:var(--warn)}.change{padding:10px 0;border-bottom:1px solid var(--line)}.change:last-child{border:0}.hidden{display:none!important}a{color:var(--blue)}#search{flex:1;min-width:110px}#leagueFilter{max-width:100%;flex:1}#selectedDate{font-size:16px}footer{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6}@media(max-width:540px){main{padding:12px 10px 60px}.panel{padding:10px}.calendar{gap:3px}.calendar button{padding:7px 0}.teams{font-size:13px}.stat{padding:8px}.stat b{font-size:19px}button,select,input{padding:9px}h1{font-size:23px}}
 </style></head>
 <body><main>
-<header><div><h1>MatchDesk <small>2.0</small></h1><small>F1.5 · B1.4 · Giờ Việt Nam (UTC+7)</small></div><button id="refresh">↻ Làm mới</button></header>
+<header><div><h1>MatchDesk <small>2.2</small></h1><small>F1.5 · B1.4 · Giờ Việt Nam (UTC+7)</small></div><button id="refresh">↻ Làm mới</button></header>
 <section class="panel"><div class="stats"><div class="stat"><small>Trận trong dữ liệu</small><b id="total">—</b></div><div class="stat"><small>Giải có lịch</small><b id="covered">—</b></div><div class="stat"><small>Lịch xa nhất</small><b id="latest">—</b></div></div><p id="syncStatus" class="muted" role="status">Đang tải dữ liệu...</p><p id="warning" class="notice hidden"></p></section>
 <nav class="row tabs" aria-label="Màn hình"><button class="active" data-tab="calendar">Lịch thi đấu</button><button data-tab="changes">Thay đổi <span id="changeCount"></span></button><button data-tab="coverage">Nguồn dữ liệu</button></nav>
 <section id="calendarTab">
@@ -19,7 +19,7 @@
 </section>
 <section id="changesTab" class="hidden"><h2>Nhật ký thay đổi lịch</h2><div class="panel"><div id="changes"></div></div></section>
 <section id="coverageTab" class="hidden"><h2>Độ phủ 14 giải</h2><p class="muted">Ngày có dữ liệu gần nhất và thời điểm đồng bộ của từng giải. Không có trận trong file không đồng nghĩa với không có trận ngoài thực tế.</p><div id="coverage" class="coverage"></div></section>
-<footer>Ứng dụng chỉ hiển thị lịch thi đấu. Dữ liệu từ các nhà cung cấp; kiểm tra thông tin với lịch chính thức của giải khi cần. Chu kỳ dự kiến: 6 giờ. <a href="https://github.com/titnguyendinh3105-pixel/MatchDesk/actions">Trạng thái đồng bộ trên GitHub</a>.</footer>
+<footer>Ứng dụng chỉ hiển thị lịch thi đấu. Dữ liệu từ các nhà cung cấp; kiểm tra thông tin với lịch chính thức của giải khi cần. GitHub cập nhật khoảng 6 giờ/lần. CBA đọc trực tiếp từ lịch đăng ký công khai khi mở trang. <a href="https://github.com/titnguyendinh3105-pixel/MatchDesk/actions">Trạng thái đồng bộ trên GitHub</a>.</footer>
 </main>
 <script>
 'use strict';
@@ -35,8 +35,8 @@ const add=(d,n)=>{let t=parse(d);t.setUTCDate(t.getUTCDate()+n);return key(t)};
 const fmt=(t,opt={})=>new Intl.DateTimeFormat('vi-VN',{timeZone:tz,...opt}).format(new Date(t));
 const short=d=>d?d.slice(8,10)+'/'+d.slice(5,7):'—';
 const time=t=>fmt(t,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-const statusLabels={scheduled:'Chưa đấu',postponed:'Hoãn',cancelled:'Hủy',delayed:'Trì hoãn',final:'Đã kết thúc',live:'Đang đấu',tbd:'Chưa chốt',unknown:'Chưa rõ'};
-const coverageLabels={ok:'Đã nhận dữ liệu',partial:'Dữ liệu một phần',error:'Lỗi nguồn',empty_unverified:'Chưa xác minh lịch trống',key_required:'Nguồn cũ chưa đồng bộ',source_pending:'Đang xác minh nguồn công khai'};
+const statusLabels={scheduled:'Chưa đấu',postponed:'Hoãn',cancelled:'Hủy',delayed:'Trì hoãn',final:'Đã kết thúc',live:'Đang đấu',tbd:'Chưa chốt',unknown:'Chưa rõ',not_listed:'Không còn trong nguồn · chưa xác nhận'};
+const coverageLabels={ok:'Đã nhận dữ liệu',partial:'Dữ liệu một phần',error:'Lỗi nguồn',empty_unverified:'Chưa xác minh lịch trống',key_required:'Nguồn cũ chưa đồng bộ',source_pending:'Đang xác minh nguồn công khai',subscribed:'Đã đọc lịch iCal'};
 let data={matches:[],coverage:{},changes:[]},selected=dayKey(new Date()),sport='all',league='all',mode='week',search='',tab='calendar';
 const $=id=>document.getElementById(id);
 const el=(tag,cls,txt)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
@@ -52,13 +52,75 @@ if(!ms.length){list.append(el('div','panel muted','Chưa có trận trong dữ l
 let groups=new Map();for(let m of ms){let t=m.time_tbd?'Chưa chốt giờ':time(m.start);if(!groups.has(t))groups.set(t,[]);groups.get(t).push(m)}
 for(let [t,arr] of groups){let group=el('div','group'),head=el('div','grouphead');head.append(el('span','time',t),el('span','',arr.length+' trận'));group.append(head);for(let m of arr){let l=byId[m.league],card=el('article','match'),meta=el('div','league');meta.append(el('span','',(l.sport==='football'?'⚽ ':'🏀 ')+leagueName(l)),el('span','state',statusLabels[m.status]||m.status));let teams=el('div','teams');teams.append(el('span','',m.home),el('span','vs','vs'),el('span','',m.away));card.append(meta,teams,el('small','',m.source||'Nguồn chưa rõ'));group.append(card)}list.append(group)}
 }
-function renderCoverage(){let target=$('coverage');target.replaceChildren();for(let l of leagues){let m=data.coverage[l.id]||{},box=el('article');box.append(el('h3','',leagueName(l)),el('p',m.state==='ok'?'ok':'warning',coverageLabels[m.state]||'Chưa đồng bộ'),el('div','muted',(m.stored||0)+' trận lưu · Xa nhất: '+(m.latest_fixture||'—')),el('div','muted','Kiểm tra: '+(m.checked_at?fmt(m.checked_at,{dateStyle:'short',timeStyle:'short'}):'—')),el('div','muted','Thành công gần nhất: '+(m.last_success?fmt(m.last_success,{dateStyle:'short',timeStyle:'short'}):'—')),el('div','muted',m.provider||'Chưa kết nối'));if(m.note)box.append(el('p','muted',m.note));if(l.id==='cba'){const a=el('a','','Xem lịch chính thức CBA');a.href='https://www.cbaleague.com/';a.target='_blank';a.rel='noopener noreferrer';box.append(a);}target.append(box)}}
+function renderCoverage(){let target=$('coverage');target.replaceChildren();for(let l of leagues){let m=data.coverage[l.id]||{},box=el('article');box.append(el('h3','',leagueName(l)),el('p',['ok','subscribed'].includes(m.state)?'ok':'warning',coverageLabels[m.state]||'Chưa đồng bộ'),el('div','muted',(m.stored||0)+' trận lưu · Xa nhất: '+(m.latest_fixture||'—')),el('div','muted','Kiểm tra: '+(m.checked_at?fmt(m.checked_at,{dateStyle:'short',timeStyle:'short'}):'—')),el('div','muted','Thành công gần nhất: '+(m.last_success?fmt(m.last_success,{dateStyle:'short',timeStyle:'short'}):'—')),el('div','muted',m.provider||'Chưa kết nối'));if(m.note)box.append(el('p','muted',m.note));if(l.id==='cba'){const a=el('a','','Xem lịch chính thức CBA');a.href='https://www.cbaleague.com/';a.target='_blank';a.rel='noopener noreferrer';box.append(a);const feed=el('a','',' · Nguồn iCal Koyomi');feed.href='https://my-koyomi.com/en/sources/cba/';feed.target='_blank';feed.rel='noopener noreferrer';box.append(feed);}target.append(box)}}
 function renderChanges(){let target=$('changes');target.replaceChildren();if(!data.changes.length)target.append(el('div','muted','Chưa ghi nhận thay đổi kể từ lần đồng bộ đầu.'));for(let c of [...data.changes].reverse().slice(0,150)){let box=el('div','change'),l=byId[c.league];box.append(el('small','',(l?leagueName(l):c.league)+' · '+fmt(c.at,{dateStyle:'short',timeStyle:'short'})),el('h3','',c.home+' — '+c.away));if(c.kind==='new')box.append(el('div','ok','Trận mới'));for(let [k,v] of Object.entries(c.fields||{})){let a=k==='start'?fmt(v.old,{dateStyle:'short',timeStyle:'short'}):String(statusLabels[v.old]||v.old),b=k==='start'?fmt(v.new,{dateStyle:'short',timeStyle:'short'}):String(statusLabels[v.new]||v.new);box.append(el('div','warning',({start:'Thời gian',status:'Trạng thái',home:'Đội nhà',away:'Đội khách',time_tbd:'Giờ chưa chốt'})[k]||k),el('div','muted',a+' → '+b))}target.append(box)}$('changeCount').textContent=data.changes.length?'('+data.changes.length+')':''}
 function render(){let active=new Set(data.matches.map(m=>m.league));$('total').textContent=data.matches.length;$('covered').textContent=active.size+'/14';let last=data.matches.map(m=>dayKey(m.start)).sort().at(-1);$('latest').textContent=short(last);$('syncStatus').textContent=data.generated_at?'Lần kiểm tra: '+fmt(data.generated_at,{dateStyle:'short',timeStyle:'short'})+' (UTC+7)':'Chưa có lần đồng bộ thành công';let incomplete=leagues.filter(l=>data.coverage[l.id]?.state!=='ok').length;let w=$('warning');w.classList.toggle('hidden',!incomplete);w.textContent=incomplete+' giải chưa có nguồn được xác nhận đầy đủ. Xem mục Nguồn dữ liệu.';renderCalendar();renderCoverage();renderChanges()}
-async function load(){let b=$('refresh');b.disabled=true;try{let r=await fetch('./data.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);let d=await r.json();if(!Array.isArray(d.matches)||!Array.isArray(d.changes)||!d.coverage)throw Error('Schema');data=d;render()}catch(e){render();$('syncStatus').textContent='Không tải được dữ liệu mới. '+(data.generated_at?'Đang giữ dữ liệu đã tải trong phiên.':'Chờ workflow tạo data.json.');$('warning').textContent='Kiểm tra GitHub Actions; không coi lịch trống là không có trận.';$('warning').classList.remove('hidden')}finally{b.disabled=false}}
+
+const CBA_FEED='https://raw.githubusercontent.com/SephirothKid/koyomi-data/main/ical/sports/basketball/cba-en.ics';
+const CBA_CACHE='matchdesk.cba.subscription.v1';
+function parseCbaFeed(raw,now){
+ if(typeof raw!=='string'||raw.length>2500000||!/^BEGIN:VCALENDAR\b/.test(raw.trim())||!raw.includes('END:VCALENDAR'))throw Error('iCal không hợp lệ');
+ const rows=new Map(),seen=new Set();let count=0,skipped=0,verified='';
+ const cutoff=new Date(now.getTime()-2*86400000);
+ for(const block of raw.replace(/\r?\n[ \t]/g,'').matchAll(/(?:^|\n)BEGIN:VEVENT\r?\n([\s\S]*?)\r?\nEND:VEVENT(?=\r?\n|$)/g)){
+  count++;const f={};let startLine='';
+  for(const line of block[1].split(/\r?\n/)){const i=line.indexOf(':');if(i<0)continue;const k=line.slice(0,i),v=line.slice(i+1);if(k.split(';')[0]==='DTSTART'){f.DTSTART=v;startLine=k}else f[k]=v}
+  const m=/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})(Z?)$/.exec(f.DTSTART||'');
+  const names=/^CBA League Schedule · (?:Regular Season(?: Round \d+)?|Playoffs?[^·]*|Finals?[^·]*) · (.+?) @ (.+)$/.exec(f.SUMMARY||'');
+  if(!/^cba-cba-\d{4}-\d+@koyomi\.cast$/.test(f.UID||'')||!m||!names||(!m[7]&&!startLine.includes('TZID=Asia/Shanghai'))){skipped++;continue}
+  const date=new Date(m[1]+'-'+m[2]+'-'+m[3]+'T'+m[4]+':'+m[5]+':'+m[6]+(m[7]?'Z':'+08:00'));
+  if(!Number.isFinite(date.getTime())){skipped++;continue}
+  const id='koyomi:'+f.UID;if(seen.has(id))throw Error('Trùng ID CBA');seen.add(id);
+  if(/^\d{8}T\d{6}Z?$/.test(f.DTSTAMP||'')&&f.DTSTAMP>verified)verified=f.DTSTAMP;
+  if(date<cutoff)continue;
+  const status=f.STATUS==='CANCELLED'?'cancelled':date>=now?'scheduled':/\\nScore:\s*.+?\d+\s*[-–]\s*\d+/.test(f.DESCRIPTION||'')?'final':'unknown';
+  rows.set(id,{id,league:'cba',home:names[2].trim(),away:names[1].trim(),start:date.toISOString(),status,time_tbd:false,source:'Koyomi Cast · CBA iCal',last_seen:now.toISOString()});
+ }
+ if(!count||!seen.size)throw Error('Không nhận dạng được lịch CBA');
+ return {matches:[...rows.values()].sort((a,b)=>a.start.localeCompare(b.start)||a.id.localeCompare(b.id)),parsed:seen.size,skipped,verified};
+}
+let baseData={matches:[],coverage:{},changes:[]};
+let cbaCache={matches:[],changes:[],checked_at:null,verified:null};
+try{const v=JSON.parse(localStorage.getItem(CBA_CACHE)||'null');if(v&&Array.isArray(v.matches)&&Array.isArray(v.changes))cbaCache=v}catch(e){}
+function cbaSnapshot(parsed,now){
+ const previous=new Map(cbaCache.matches.map(m=>[m.id,m])),next=new Map(parsed.matches.map(m=>[m.id,m])),changes=[...cbaCache.changes];
+ for(const m of next.values()){
+  const before=previous.get(m.id),fields={};
+  if(before)for(const k of ['start','home','away','status','time_tbd'])if(before[k]!==m[k]&&(k!=='status'||['cancelled','postponed','scheduled','not_listed'].includes(m[k])))fields[k]={old:before[k],new:m[k]};
+  if(cbaCache.checked_at&&((!before&&new Date(m.start)>=now)||Object.keys(fields).length))changes.push({at:now.toISOString(),id:m.id,league:'cba',home:m.home,away:m.away,kind:before?'changed':'new',fields});
+ }
+ for(const before of previous.values()){
+  if(next.has(before.id)||new Date(before.start)<now)continue;
+  const m={...before,status:'not_listed'};next.set(m.id,m);
+  if(before.status!=='not_listed')changes.push({at:now.toISOString(),id:m.id,league:'cba',home:m.home,away:m.away,kind:'changed',fields:{status:{old:before.status,new:'not_listed'}}});
+ }
+ cbaCache={matches:[...next.values()],changes:changes.slice(-250),checked_at:now.toISOString(),verified:parsed.verified,parsed:parsed.parsed,skipped:parsed.skipped};
+ try{localStorage.setItem(CBA_CACHE,JSON.stringify(cbaCache))}catch(e){}
+}
+async function fetchCba(){
+ const now=new Date();let error='';const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),15000);
+ try{const r=await fetch(CBA_FEED,{mode:'cors',credentials:'omit',cache:'no-cache',signal:ctrl.signal});if(!r.ok)throw Error('HTTP '+r.status);cbaSnapshot(parseCbaFeed(await r.text(),now),now)}
+ catch(e){error=e.name==='AbortError'?'Hết thời gian kết nối':String(e.message||e)}finally{clearTimeout(timer)}
+ const matches=cbaCache.matches.filter(m=>new Date(m.start)>=new Date(now.getTime()-2*86400000)),last=matches.map(m=>dayKey(m.start)).sort().at(-1)||null,missing=matches.filter(m=>m.status==='not_listed').length;
+ const note=(error?'Không đọc được lịch mới: '+error+'. Giữ lịch đã lưu trên thiết bị (nếu có). ':'Đọc iCal công khai trực tiếp khi mở MatchDesk. ')+'Nguồn: Koyomi Cast, không đăng nhập, không chép dữ liệu CBA vào repo. '+(missing?missing+' trận không còn trong nguồn, chưa xác nhận hủy. ':'')+(cbaCache.verified?'Mốc DTSTAMP nguồn: '+cbaCache.verified.slice(0,8)+'. ':'')+(cbaCache.skipped?cbaCache.skipped+' mục không thuộc định dạng trận hỗ trợ. ':'')+'Nhật ký CBA lưu riêng trên trình duyệt.';
+ return {matches,changes:cbaCache.changes,coverage:{provider:'Koyomi Cast · CBA iCal',state:error?'error':matches.length?'subscribed':'empty_unverified',stored:matches.length,received:error?0:cbaCache.parsed,latest_fixture:last,checked_at:now.toISOString(),last_success:cbaCache.checked_at,note}};
+}
+
+let loading=false;
+async function load(){
+ if(loading)return;loading=true;let b=$('refresh');b.disabled=true;let baseError='';
+ try{
+  const main=async()=>{try{const r=await fetch('./data.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.matches)||!Array.isArray(d.changes)||!d.coverage)throw Error('Schema');baseData=d}catch(e){baseError=String(e.message||e)}};
+  const [,cba]=await Promise.all([main(),fetchCba()]);
+  data={...baseData,matches:[...baseData.matches.filter(m=>m.league!=='cba'),...cba.matches],coverage:{...baseData.coverage,cba:cba.coverage},changes:[...baseData.changes.filter(c=>c.league!=='cba'),...cba.changes].sort((a,b)=>a.at.localeCompare(b.at))};
+  render();$('syncStatus').textContent=(baseData.generated_at?'GitHub: '+fmt(baseData.generated_at,{dateStyle:'short',timeStyle:'short'})+' (UTC+7)':'Chưa tải được lịch GitHub')+' · CBA: '+(cba.coverage.last_success?fmt(cba.coverage.last_success,{dateStyle:'short',timeStyle:'short'}):'chưa đọc được');
+  if(baseError){$('warning').textContent='Không tải được lịch GitHub mới. Giữ dữ liệu đã có trong phiên; kiểm tra mục Nguồn dữ liệu.';$('warning').classList.remove('hidden')}
+ }catch(e){$('warning').textContent='Lỗi đọc dữ liệu: '+String(e.message||e);$('warning').classList.remove('hidden')}finally{b.disabled=false;loading=false}
+}
+
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));for(let t of ['calendar','changes','coverage'])$(t+'Tab').classList.toggle('hidden',t!==tab)});
 document.querySelectorAll('[data-sport]').forEach(b=>b.onclick=()=>{sport=b.dataset.sport;league='all';document.querySelectorAll('[data-sport]').forEach(x=>x.classList.toggle('active',x===b));leagueOptions();renderCalendar()});
 $('leagueFilter').onchange=e=>{league=e.target.value;renderCalendar()};$('search').oninput=e=>{search=e.target.value.trim().toLowerCase();renderCalendar()};
 function move(n){if(mode==='week')selected=add(selected,n*7);else{let d=parse(selected);selected=key(new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+n,1)))}renderCalendar()}
-$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('todayBtn').onclick=()=>{selected=dayKey(new Date());renderCalendar()};$('viewBtn').onclick=()=>{mode=mode==='week'?'month':'week';$('viewBtn').textContent=mode==='week'?'Tháng':'Tuần';renderCalendar()};$('refresh').onclick=load;leagueOptions();render();load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);$('todayBtn').onclick=()=>{selected=dayKey(new Date());renderCalendar()};$('viewBtn').onclick=()=>{mode=mode==='week'?'month':'week';$('viewBtn').textContent=mode==='week'?'Tháng':'Tuần';renderCalendar()};$('refresh').onclick=load;leagueOptions();render();load();document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});setInterval(()=>{if(!document.hidden)load()},15*60*1000);
 </script></body></html>
