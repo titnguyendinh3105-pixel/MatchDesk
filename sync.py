@@ -93,31 +93,66 @@ def espn_window(league, sport, slug, lo, hi):
     rows = [from_espn(e,league) for e in q["events"]]
     return [r for r in rows if START <= vn_day(r["start"]) <= END]
 
+def describe_error(e):
+    # Only include safe diagnostic details; never echo provider bodies or keys.
+    code = getattr(e, "code", None)
+    if isinstance(code, int):
+        return "HTTP " + str(code)
+    if isinstance(e, ValueError):
+        return str(e)[:150]
+    return type(e).__name__
+
 def get_espn(league,sport,slug):
-    # NBL's site endpoint may reject ranges; use single days for 30 days.
-    # All other ESPN providers use 14-day windows, avoiding oversized responses.
-    rows, errors = [], []
-    lo = START - timedelta(days=1)
-    last = min(END, TODAY+timedelta(days=30)) if league=="nbl" else END
-    step = 1 if league=="nbl" else 14
-    windows = []
-    while lo <= last:
-        hi = min(last,lo+timedelta(days=step-1))
-        windows.append((lo,hi))
-        lo = hi+timedelta(days=1)
-    completed = []
-    for lo,hi in windows:
+    rows, errors, completed = [], [], []
+    first = START - timedelta(days=1)
+    daily_end = min(END, TODAY+timedelta(days=30))
+    fallback = league == "nbl"
+    last = daily_end if fallback else END
+
+    def attempt(lo, hi):
         try:
             rows.extend(espn_window(league,sport,slug,lo,hi))
             completed.append((str(lo),str(hi)))
+            return True
         except Exception as e:
-            errors.append(str(lo)+": "+type(e).__name__)
-            # Avoid hammering a broken or rate-limited endpoint.
-            if len(errors)>=3: break
-        time.sleep(0.25)
-    return rows, {"provider":"ESPN (unofficial)","state":"partial" if errors and completed else "error" if errors else "ok",
+            errors.append(str(lo)+": "+describe_error(e))
+            return False
+        finally:
+            time.sleep(0.35)
+
+    # Try a multi-day request first. If the provider does not support it,
+    # switch to individual days for the near-term window.
+    if not fallback:
+        hi = min(last,first+timedelta(days=13))
+        if attempt(first,hi):
+            lo = hi+timedelta(days=1)
+            consecutive = 0
+            while lo <= last:
+                hi = min(last,lo+timedelta(days=13))
+                consecutive = 0 if attempt(lo,hi) else consecutive+1
+                if consecutive >= 3: break
+                lo = hi+timedelta(days=1)
+        else:
+            fallback = True
+            last = daily_end
+    if fallback:
+        lo = first
+        consecutive = 0
+        while lo <= last:
+            consecutive = 0 if attempt(lo,lo) else consecutive+1
+            if consecutive >= 3: break
+            lo += timedelta(days=1)
+    expected = (last-first).days+1
+    successful_days = sum((datetime.fromisoformat(b)-datetime.fromisoformat(a)).days+1 for a,b in completed)
+    state = "error" if not completed else "ok" if successful_days==expected and last==END else "partial"
+    if league=="nbl" and successful_days==expected:
+        state="ok"  # Only the explicitly reported 30-day window was queried.
+    note = ("Daily fallback; near-term window only. " if fallback and league!="nbl" else "")
+    note += "; ".join(errors[:3]) if errors else "Response received; completeness not guaranteed"
+    return rows, {"provider":"ESPN (unofficial)","state":state,
                   "requested_from":str(START),"requested_to":str(last),
-                  "successful_windows":completed,"error_count":len(errors),"note":("; ".join(errors[:3]) if errors else "Response received; completeness not guaranteed")}
+                  "successful_windows":completed,"error_count":len(errors),"note":note}
+
 
 def get_basket(league):
     key = os.environ.get("API_BASKETBALL_KEY","")
@@ -201,7 +236,7 @@ def main():
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
     tmp.replace(OUT)
     for k,m in data["coverage"].items():
-        print(k,m["state"],m["received"],"received",m["stored"],"stored")
+        print(k,m["state"],m["received"],"received",m["stored"],"stored",m.get("note",""))
     print("Total fixtures:",len(data["matches"]))
 
 if __name__=="__main__":
