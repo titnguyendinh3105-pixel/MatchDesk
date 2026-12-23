@@ -2,7 +2,6 @@
 No odds, credentials, or private engine files are published.
 """
 import json
-import os
 import re
 import time
 from datetime import datetime, timedelta, timezone
@@ -18,7 +17,6 @@ START = TODAY - timedelta(days=2)
 END = TODAY + timedelta(days=180)
 OUT = Path("site/data.json")
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/"
-BASKET = "https://v1.basketball.api-sports.io/"
 LEAGUES = [
     ("epl","football","Anh","Premier League","eng.1"),
     ("seriea","football","Ý","Serie A","ita.1"),
@@ -36,12 +34,10 @@ LEAGUES = [
     ("kbl","basketball","Hàn Quốc","KBL",None),
 ]
 
-def get(url, params=None, key=None):
+def get(url, params=None):
     if params:
         url += "?" + urlencode(params)
     headers = {"User-Agent": "MatchDesk/2.0 fixture-calendar", "Accept": "application/json"}
-    if key:
-        headers["x-apisports-key"] = key
     with urlopen(Request(url, headers=headers), timeout=25) as response:
         result = json.load(response)
     if not isinstance(result, dict):
@@ -154,48 +150,107 @@ def get_espn(league,sport,slug):
                   "successful_windows":completed,"error_count":len(errors),"note":note}
 
 
-def get_basket(league):
-    key = os.environ.get("API_BASKETBALL_KEY","")
-    if not key:
-        return [],{"provider":"API-Basketball","state":"key_required","note":"Set API_BASKETBALL_KEY in GitHub Actions secrets"}
-    search = league.upper()
-    q = get(BASKET+"leagues",{"search":search},key)
-    expected = ("china",) if league=="cba" else ("southkorea","korearepublic","korea")
-    def norm(v): return re.sub(r"[^a-z0-9]","",v.lower())
-    choices = [x for x in q.get("response",[]) if norm(x["name"])==league and norm(x["country"]["name"]) in expected]
-    if len(choices)!=1:
-        raise ValueError("Could not uniquely identify league")
-    item = choices[0]
-    y = TODAY.year if TODAY.month>=7 else TODAY.year-1
-    seasons = {str(x["season"]) for x in item.get("seasons",[])}
-    wanted = [str(y)+"-"+str(y+1),str(TODAY.year)]
-    selected = next((x for x in wanted if x in seasons),None)
-    if not selected:
-        raise ValueError("Current season unavailable")
-    q = get(BASKET+"games",{"league":item["id"],"season":selected,"timezone":"UTC"},key)
-    if q.get("paging",{}).get("total",1)>1:
-        raise ValueError("Paginated response not supported")
-    if not isinstance(q.get("response"),list):
-        raise ValueError("Missing games")
-    rows = []
-    for x in q["response"]:
-        start = stamp(dt(x["date"]))
-        if not START <= vn_day(start) <= END: continue
-        status = x["status"]["short"]
-        state = {"NS":"scheduled","FT":"final","AOT":"final","POST":"postponed","CANC":"cancelled","SUSP":"delayed","ABD":"cancelled"}.get(status,"live" if status in ("Q1","Q2","Q3","Q4","OT","BT","HT") else "unknown")
-        rows.append({"id":"apisports:"+league+":"+str(x["id"]),"league":league,"home":x["teams"]["home"]["name"],"away":x["teams"]["away"]["name"],"start":start,"status":state,"time_tbd":False,"source":"API-Basketball"})
-    return rows,{"provider":"API-Basketball","state":"ok","season":selected,"requested_from":str(START),"requested_to":str(END),"note":"Season response received; completeness not guaranteed"}
+def get_kbl():
+    # Independent lightweight adapter, informed by the MIT-licensed
+    # SportsDataverse KBL endpoint documentation and parser schema:
+    # https://github.com/titnguyendinh3105-pixel/sportsdataverse-py-4.1-
+    # No API key, cookie, proxy or third-party subscription required.
+    kst = timezone(timedelta(hours=9))
+    rows, windows, errors = [], [], []
+    lo = START
+    last = END + timedelta(days=1)
+    while lo <= last:
+        hi = min(last, lo.replace(month=12, day=31))
+        a, b = lo.strftime("%Y%m%d"), hi.strftime("%Y%m%d")
+        url = "https://api.kbl.or.kr/match/list?" + urlencode({"fromDate": a, "toDate": b})
+        try:
+            headers = {"User-Agent": "MatchDesk/2.1 fixture-calendar",
+                       "Accept": "application/json", "Channel": "WEB", "TeamCode": "XX"}
+            with urlopen(Request(url, headers=headers), timeout=25) as response:
+                body = json.load(response)
+            if not isinstance(body, list):
+                raise ValueError("Expected a KBL schedule list")
+            batch = []
+            for x in body:
+                if not isinstance(x, dict):
+                    raise ValueError("Invalid KBL record")
+                if str(x.get("seasonGrade")) != "1":
+                    continue
+                if str(x.get("seasonCategory")) not in ("R", "PO", "CP"):
+                    continue  # Exclude reserve, cup, all-star and international games.
+                date = str(x.get("gameDate", "")).replace("-", "")
+                if not re.fullmatch(r"\d{8}", date) or not a <= date <= b:
+                    raise ValueError("KBL date outside requested window")
+                gid = str(x.get("gmkey", ""))
+                if not re.fullmatch(r"S\d+G\d{2}N\d+", gid):
+                    raise ValueError("Invalid KBL game identifier")
+                home = x.get("tnameFH") or x.get("tnameH")
+                away = x.get("tnameFA") or x.get("tnameA")
+                if not isinstance(home, str) or not isinstance(away, str) or not home.strip() or not away.strip():
+                    continue  # Do not create fake matchups before playoff teams are known.
+                clock = str(x.get("gameStart") or "").strip()
+                if re.fullmatch(r"\d{3,4}", clock):
+                    clock = clock.zfill(4)[:2]+":"+clock.zfill(4)[2:]
+                if re.fullmatch(r"\d{2}:\d{2}:\d{2}", clock):
+                    clock = clock[:5]
+                tbd = not bool(re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", clock))
+                start = datetime.strptime(date+" "+("12:00" if tbd else clock), "%Y%m%d %H:%M").replace(tzinfo=kst)
+                status = ("final" if str(x.get("isEnded"))=="1" else
+                          "live" if str(x.get("isStarted"))=="1" else
+                          "tbd" if tbd else "scheduled" if start >= NOW else "unknown")
+                start = stamp(start.astimezone(UTC))
+                if START <= vn_day(start) <= END:
+                    batch.append({"id":"kbl:"+gid, "league":"kbl", "home":home.strip(), "away":away.strip(),
+                                  "start":start, "status":status, "time_tbd":tbd, "source":"KBL official website (public endpoint)"})
+            rows.extend(batch)
+            windows.append((str(lo),str(hi)))
+        except Exception as e:
+            errors.append(str(lo)+": "+describe_error(e))
+        time.sleep(1.1)
+        lo = hi + timedelta(days=1)
+    return rows, {"provider":"KBL / SportsDataverse schema", "state":"partial" if errors and windows else "error" if errors else "ok",
+                  "requested_from":str(START), "requested_to":str(END), "successful_windows":windows,
+                  "error_count":len(errors), "note":"; ".join(errors) if errors else "Public schedule received; completeness not guaranteed"}
+
+def get_cba():
+    # SDV's direct CBA data host is documented to drop datacenter connections.
+    # Do not bypass that restriction, use a residential proxy, or guess fixtures.
+    # Probe only the public league homepage, not the protected data host.
+    from html.parser import HTMLParser
+    class VisiblePage(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.skip = 0
+            self.text = []
+        def handle_starttag(self, tag, attrs):
+            if tag in ("script","style"): self.skip += 1
+        def handle_endtag(self, tag):
+            if tag in ("script","style") and self.skip: self.skip -= 1
+        def handle_data(self, text):
+            if not self.skip and text.strip(): self.text.append(text.strip())
+    url = "https://www.cbaleague.com/"
+    try:
+        with urlopen(Request(url, headers={"User-Agent":"MatchDesk/2.1 fixture-calendar", "Accept":"text/html"}), timeout=15) as response:
+            raw = response.read(2_000_000)
+            encoding = response.headers.get_content_charset() or "utf-8"
+        parser = VisiblePage()
+        parser.feed(raw.decode(encoding, errors="replace"))
+        dated = sum(bool(re.search(r"20\d{2}-\d{2}-\d{2}", t)) for t in parser.text)
+        note = "Official HTML reachable; date markers: "+str(dated)+". Structured match parser not validated; no fixtures imported."
+    except Exception as e:
+        note = "Official HTML unavailable: "+describe_error(e)+". No proxy or key used."
+    return [], {"provider":"CBA official website", "state":"source_pending", "source_url":url, "note":note}
 
 def fetch_one(l):
     league,sport,_,_,slug = l
     try:
-        rows,meta = get_espn(league,sport,slug) if slug else get_basket(league)
+        rows,meta = get_espn(league,sport,slug) if slug else (get_kbl() if league=="kbl" else get_cba())
         if meta["state"]=="ok" and not rows:
             meta["state"]="empty_unverified"
         return league,rows,meta
     except Exception as e:
         # Do not print provider response or credentials.
-        return league,[],{"provider":"ESPN" if slug else "API-Basketball","state":"error","note":type(e).__name__}
+        return league,[],{"provider":"ESPN" if slug else league.upper()+" official website","state":"error","note":type(e).__name__}
 
 def merge(old, results, now):
     previous = {x["id"]:x for x in old.get("matches",[])}
@@ -205,7 +260,7 @@ def merge(old, results, now):
     for league,rows,meta in results:
         meta["checked_at"] = now
         meta["received"] = len({r["id"] for r in rows})
-        if meta["state"]=="ok":
+        if meta["state"]=="ok" or (meta["state"]=="partial" and rows):
             meta["last_success"] = now
         else:
             meta["last_success"] = status.get(league,{}).get("last_success")
