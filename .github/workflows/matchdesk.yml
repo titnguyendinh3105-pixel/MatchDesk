@@ -32,8 +32,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Validate and update fixtures
-        env:
-          API_BASKETBALL_KEY: ${{ secrets.API_BASKETBALL_KEY }}
         run: |
           python -m py_compile sync.py
           python sync.py
