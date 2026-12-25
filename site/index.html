@@ -135,7 +135,7 @@ footer{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
 </style></head>
 <body><main>
-<header><div class="logo" aria-hidden="true">M</div><div class="brand"><h1>MatchDesk <small>2.6</small></h1><small>F1.5 · B1.4 · Giờ Việt Nam (UTC+7)</small></div><button id="refresh">↻ Làm mới</button></header>
+<header><div class="logo" aria-hidden="true">M</div><div class="brand"><h1>MatchDesk <small>2.6.1</small></h1><small>F1.5 · B1.4 · Giờ Việt Nam (UTC+7)</small></div><button id="refresh">↻ Làm mới</button></header>
 <section class="sync-panel"><details class="sync-details"><summary><span class="dot" aria-hidden="true"></span><span id="syncStatus" role="status">Đang tải dữ liệu...</span><span>· Chi tiết</span></summary><div class="stats"><div class="stat"><small>Trận trong dữ liệu</small><b id="total">—</b></div><div class="stat"><small>Giải có lịch</small><b id="covered">—</b></div><div class="stat"><small>Lịch xa nhất</small><b id="latest">—</b></div></div></details><p id="warning" class="notice hidden"></p></section>
 <nav class="row tabs primary-nav" aria-label="Màn hình"><button class="active" data-tab="calendar"><span class="nav-icon" aria-hidden="true">▦</span><span>Lịch thi đấu</span></button><button data-tab="changes"><span class="nav-icon" aria-hidden="true">↺</span><span>Thay đổi <span id="changeCount"></span></span></button><button data-tab="coverage"><span class="nav-icon" aria-hidden="true">◎</span><span>Nguồn dữ liệu</span></button></nav>
 <section id="calendarTab">
@@ -147,7 +147,7 @@ footer{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6}
 </section>
 <section id="changesTab" class="hidden"><h2>Nhật ký thay đổi lịch</h2><div class="panel"><div id="changes"></div></div></section>
 <section id="coverageTab" class="hidden"><h2>Độ phủ 15 giải</h2><p class="muted">Ngày có dữ liệu gần nhất và thời điểm đồng bộ của từng giải. Không có trận trong file không đồng nghĩa với không có trận ngoài thực tế.</p><div id="coverage" class="coverage"></div></section>
-<footer>Ứng dụng chỉ hiển thị lịch thi đấu. Dữ liệu từ các nhà cung cấp; kiểm tra thông tin với lịch chính thức của giải khi cần. GitHub kiểm tra lịch mỗi 15 phút theo lịch dự kiến (có thể chậm khi quá tải). Trạng thái trực tiếp: kiểm tra mỗi 1 phút khi app đang mở, nếu nguồn hỗ trợ. CBA đọc lịch iCal mỗi 15 phút, chưa có nguồn đồng hồ live; KBL chỉ hiển thị hiệp khi nguồn có dữ liệu. <a href="https://github.com/titnguyendinh3105-pixel/MatchDesk/actions">Trạng thái đồng bộ trên GitHub</a>.</footer>
+<footer>Ứng dụng chỉ hiển thị lịch thi đấu. Dữ liệu từ các nhà cung cấp; kiểm tra thông tin với lịch chính thức của giải khi cần. GitHub kiểm tra lịch mỗi 15 phút theo lịch dự kiến (có thể chậm khi quá tải). Trạng thái trực tiếp: kiểm tra mỗi 1 phút khi app đang mở, nếu nguồn hỗ trợ. CBA đọc lịch iCal mỗi 15 phút. CBA/KBL kiểm tra trạng thái dự phòng từ SportScore; chỉ hiển thị hiệp và đồng hồ khi nguồn có dữ liệu xác nhận. <a href="https://sportscore.com/" target="_blank" rel="noopener noreferrer">Powered by SportScore</a>. <a href="https://github.com/titnguyendinh3105-pixel/MatchDesk/actions">Trạng thái đồng bộ trên GitHub</a>.</footer>
 </main>
 <script>
 'use strict';
@@ -278,7 +278,8 @@ function statusView(m,now=Date.now()){
 function drawLiveBadge(node,m){
  const s=statusView(m);
  node.className='state '+s.state;
- if(node.textContent!==s.label)node.textContent=s.label;
+ const label=s.label+(s.source==='SportScore'?' · SportScore':'');
+ if(node.textContent!==label)node.textContent=label;
  node.title=s.at?'Lần nhận trạng thái: '+fmt(s.at,{hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'})+(s.source?' · '+s.source:''):'Trạng thái từ lịch thi đấu; không suy đoán đồng hồ trận.';
 }
 function repaintLive(){
@@ -301,6 +302,76 @@ function putLive(m,x,source){
  if(!x)return;
  liveCache.set(m.id,{...x,at:Date.now(),start:m.start,source});
 }
+
+/* Public SportScore widget API, with visible attribution.
+ * Only CBA and KBL are enabled after provider verification.
+ * Never republish odds, scores or raw responses; never guess fixture joins. */
+const SPORT_SCORE_ALIASES=Object.freeze({"shanghaijiushisharks":"shanghaisharks","ulsanmobisphoebus":"ulsanhyundaimobisphoebus","anyangredboosters":"anyangjungkwanjangredboosters","anyangjungkwanjang":"anyangjungkwanjangredboosters","busankccegis":"busankccegis","shandonghispeedkirin":"shandonghispeedkirin","shandonghighspeedkirin":"shandonghispeedkirin"});
+function sportScoreTeam(name){
+ const key=String(name??'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+ return SPORT_SCORE_ALIASES[key]||key;
+}
+function sportScoreLeague(row){
+ const name=String(row?.competition||'').trim().toLowerCase();
+ return name==='chinese basketball association'?'cba':name==='korean basketball league'?'kbl':null;
+}
+function sportScoreMatch(m,rows){
+ const h=sportScoreTeam(m.home),a=sportScoreTeam(m.away),start=Date.parse(m.start);
+ if(!h||!a||!Number.isFinite(start))return null;
+ const exact=rows.filter(r=>sportScoreLeague(r)===m.league&&sportScoreTeam(r.home)===h&&sportScoreTeam(r.away)===a&&Number.isFinite(Date.parse(r.time))&&Math.abs(Date.parse(r.time)-start)<=120000);
+ return exact.length===1?exact[0]:null;
+}
+function parseSportScore(r){
+ if(!r)return null;
+ const s=String(r.status||'').trim().toLowerCase().replace(/[\s_-]/g,'');
+ const info=String(r.status_text||'').trim();
+ if(['finished','final','ended','completed','afterovertime'].includes(s))return {state:'final',label:'Đã kết thúc'};
+ if(['canceled','cancelled'].includes(s))return {state:'cancelled',label:'Đã hủy'};
+ if(s==='postponed')return {state:'postponed',label:'Hoãn'};
+ if(['delayed','suspended','interrupted'].includes(s))return {state:'delayed',label:'Trì hoãn'};
+ if(!['live','inprogress','inplay','halftime'].includes(s))return null;
+ if(s==='halftime'||/half[\s-]*time/i.test(info))return {state:'live',label:'Nghỉ giữa trận'};
+ const q=/(?:\bq\s*([1-4])\b|\b([1-4])q\b|\b([1-4])(?:st|nd|rd|th)\s+quarter\b|\bquarter\s*([1-4])\b)/i.exec(info);
+ const ot=/\b(?:overtime|ot)\s*(\d{1,2})?\b/i.exec(info);
+ const p=ot?'Hiệp phụ '+(ot[1]||'1'):q?'Hiệp '+q.slice(1).find(Boolean):'';
+ // Accept an explicitly displayed clock, not a numeric live_minute or a
+ // calculated value. The meaning of live_minute for basketball is unverified.
+ const c=/\b(\d{1,2}):([0-5]\d)\b/.exec(info);
+ const clock=p&&c&&Number(c[1])<=12?c[1].padStart(2,'0')+':'+c[2]:'';
+ return {state:'live',label:[p,clock].filter(Boolean).join(' · ')||'Đang đấu · chưa có đồng hồ'};
+}
+async function refreshSportScore(near){
+ const candidates=near.filter(m=>{
+  if(!['cba','kbl'].includes(m.league))return false;
+  const prev=getLive(m);
+  if(prev&&terminalStates.has(prev.state))return false;
+  return !prev||prev.source==='SportScore'||Date.now()-prev.at>130000||
+   (prev.state==='live'&&!/\b\d{1,2}:\d{2}\b/.test(prev.label))||prev.state==='scheduled';
+ });
+ if(!candidates.length)return;
+ const url='https://sportscore.com/api/widget/matches/?sport=basketball&limit=50';
+ try{
+  const body=await liveJSON(url,'sportscore');
+  if(!Array.isArray(body?.matches))return;
+  const updated=Date.parse(body.updated);
+  const stale=Number.isFinite(updated)&&(Date.now()-updated>180000||updated-Date.now()>120000);
+  for(const m of candidates){
+   const row=sportScoreMatch(m,body.matches),x=parseSportScore(row);
+   if(!x||(stale&&x.state==='live'))continue;
+   const prev=getLive(m);
+   // Fresh official live status takes priority over contradictory fallback.
+   if(prev&&prev.source!=='SportScore'&&Date.now()-prev.at<=130000&&prev.state==='live'){
+    if(x.state!=='live')continue;
+    const p=prev.label.match(/Hiệp (?:phụ )?\d+/)?.[0],q=x.label.match(/Hiệp (?:phụ )?\d+/)?.[0];
+    if(p&&q&&p!==q)continue;
+    if(p&&!q)continue;
+    if(!/\b\d{1,2}:\d{2}\b/.test(x.label)&&p)continue;
+   }
+   putLive(m,x,'SportScore');
+  }
+ }catch(e){/* Keep verified prior readings, never fabricate status. */}
+}
+
 async function refreshLive(){
  if(document.hidden||liveBusy||Date.now()-lastLivePoll<55000)return;
  liveBusy=true;lastLivePoll=Date.now();const now=lastLivePoll;
@@ -352,6 +423,7 @@ async function refreshLive(){
   let i=0;
   async function worker(){while(i<tasks.length){const t=tasks[i++];try{await t()}catch(e){/* Keep last reading, mark stale when needed. */}}}
   await Promise.all(Array.from({length:Math.min(3,tasks.length)},worker));
+  await refreshSportScore(near);
   repaintLive();
  }finally{liveBusy=false}
 }
