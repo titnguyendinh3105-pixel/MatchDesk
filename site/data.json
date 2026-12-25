@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T01:13:48Z",
+  "generated_at": "2026-12-25T07:17:13Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "leagues": [
     {
@@ -98,7 +98,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885358",
@@ -109,7 +109,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910169",
@@ -120,7 +120,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910170",
@@ -131,7 +131,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910171",
@@ -142,7 +142,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875320",
@@ -153,7 +153,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N112",
@@ -164,7 +164,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910172",
@@ -175,7 +175,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910173",
@@ -186,7 +186,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910174",
@@ -197,7 +197,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910175",
@@ -208,7 +208,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910176",
@@ -219,7 +219,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910177",
@@ -230,7 +230,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910178",
@@ -241,7 +241,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910179",
@@ -252,7 +252,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910180",
@@ -263,7 +263,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910181",
@@ -274,7 +274,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910182",
@@ -285,7 +285,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910183",
@@ -296,7 +296,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910184",
@@ -307,7 +307,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910185",
@@ -318,7 +318,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910186",
@@ -329,7 +329,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875347",
@@ -340,7 +340,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N113",
@@ -351,7 +351,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N114",
@@ -362,7 +362,7 @@
       "status": "final",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N115",
@@ -370,10 +370,10 @@
       "home": "고양 소노 스카이거너스",
       "away": "울산 현대모비스 피버스",
       "start": "2026-12-25T05:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N116",
@@ -381,10 +381,10 @@
       "home": "창원 LG 세이커스",
       "away": "대구 한국가스공사 페가수스",
       "start": "2026-12-25T05:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N117",
@@ -395,7 +395,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875333",
@@ -406,7 +406,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909097",
@@ -417,7 +417,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909098",
@@ -428,7 +428,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909099",
@@ -439,7 +439,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909100",
@@ -450,7 +450,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909101",
@@ -461,7 +461,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N118",
@@ -472,7 +472,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N119",
@@ -483,7 +483,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875342",
@@ -494,7 +494,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878737",
@@ -505,7 +505,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878731",
@@ -516,7 +516,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878734",
@@ -527,7 +527,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879196",
@@ -538,7 +538,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879197",
@@ -549,7 +549,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878733",
@@ -560,7 +560,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910187",
@@ -571,7 +571,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878732",
@@ -582,7 +582,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910188",
@@ -593,7 +593,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910189",
@@ -604,7 +604,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910190",
@@ -615,7 +615,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910191",
@@ -626,7 +626,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910192",
@@ -637,7 +637,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910193",
@@ -648,7 +648,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910194",
@@ -659,7 +659,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875337",
@@ -670,7 +670,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N120",
@@ -681,7 +681,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N121",
@@ -692,7 +692,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875383",
@@ -703,7 +703,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N122",
@@ -714,7 +714,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878736",
@@ -725,7 +725,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885351",
@@ -736,7 +736,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879195",
@@ -747,7 +747,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878735",
@@ -758,7 +758,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910195",
@@ -769,7 +769,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910196",
@@ -780,7 +780,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910197",
@@ -791,7 +791,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910198",
@@ -802,7 +802,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910199",
@@ -813,7 +813,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910200",
@@ -824,7 +824,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910201",
@@ -835,7 +835,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910202",
@@ -846,7 +846,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910203",
@@ -857,7 +857,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910204",
@@ -868,7 +868,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910205",
@@ -879,7 +879,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910206",
@@ -890,7 +890,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N123",
@@ -901,7 +901,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885354",
@@ -912,7 +912,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885355",
@@ -923,7 +923,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885352",
@@ -934,7 +934,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910207",
@@ -945,7 +945,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910208",
@@ -956,7 +956,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910209",
@@ -967,7 +967,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910210",
@@ -978,7 +978,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875343",
@@ -989,7 +989,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N124",
@@ -1000,7 +1000,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885357",
@@ -1011,7 +1011,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879186",
@@ -1022,7 +1022,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879190",
@@ -1033,7 +1033,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879192",
@@ -1044,7 +1044,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885350",
@@ -1055,7 +1055,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910211",
@@ -1066,7 +1066,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910212",
@@ -1077,7 +1077,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910213",
@@ -1088,7 +1088,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910214",
@@ -1099,7 +1099,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910215",
@@ -1110,7 +1110,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910216",
@@ -1121,7 +1121,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910217",
@@ -1132,7 +1132,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910218",
@@ -1143,7 +1143,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910219",
@@ -1154,7 +1154,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875335",
@@ -1165,7 +1165,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N125",
@@ -1176,7 +1176,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878730",
@@ -1187,7 +1187,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879187",
@@ -1198,7 +1198,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879188",
@@ -1209,7 +1209,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879191",
@@ -1220,7 +1220,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879193",
@@ -1231,7 +1231,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879189",
@@ -1242,7 +1242,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879194",
@@ -1253,7 +1253,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885356",
@@ -1264,7 +1264,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910220",
@@ -1275,7 +1275,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910221",
@@ -1286,7 +1286,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910222",
@@ -1297,7 +1297,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910223",
@@ -1308,7 +1308,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910224",
@@ -1319,7 +1319,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910225",
@@ -1330,7 +1330,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875336",
@@ -1341,7 +1341,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875344",
@@ -1352,7 +1352,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N126",
@@ -1363,7 +1363,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N127",
@@ -1374,7 +1374,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910226",
@@ -1385,7 +1385,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910227",
@@ -1396,7 +1396,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910228",
@@ -1407,7 +1407,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910229",
@@ -1418,7 +1418,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910230",
@@ -1429,7 +1429,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910231",
@@ -1440,7 +1440,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910232",
@@ -1451,7 +1451,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910233",
@@ -1462,7 +1462,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910234",
@@ -1473,7 +1473,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N128",
@@ -1484,7 +1484,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N129",
@@ -1495,7 +1495,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875371",
@@ -1506,7 +1506,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879182",
@@ -1517,7 +1517,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910235",
@@ -1528,7 +1528,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910236",
@@ -1539,7 +1539,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910237",
@@ -1550,7 +1550,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910238",
@@ -1561,7 +1561,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910239",
@@ -1572,7 +1572,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910240",
@@ -1583,7 +1583,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N130",
@@ -1594,7 +1594,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N131",
@@ -1605,7 +1605,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875382",
@@ -1616,7 +1616,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875345",
@@ -1627,7 +1627,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875057",
@@ -1638,7 +1638,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878728",
@@ -1649,7 +1649,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882750",
@@ -1660,7 +1660,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875014",
@@ -1671,7 +1671,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875042",
@@ -1682,7 +1682,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879178",
@@ -1693,7 +1693,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879179",
@@ -1704,7 +1704,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879181",
@@ -1715,7 +1715,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879184",
@@ -1726,7 +1726,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879185",
@@ -1737,7 +1737,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882753",
@@ -1748,7 +1748,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875076",
@@ -1759,7 +1759,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878729",
@@ -1770,7 +1770,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882748",
@@ -1781,7 +1781,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910241",
@@ -1792,7 +1792,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874986",
@@ -1803,7 +1803,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882754",
@@ -1814,7 +1814,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885340",
@@ -1825,7 +1825,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910242",
@@ -1836,7 +1836,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910243",
@@ -1847,7 +1847,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910244",
@@ -1858,7 +1858,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910245",
@@ -1869,7 +1869,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910246",
@@ -1880,7 +1880,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910247",
@@ -1891,7 +1891,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910248",
@@ -1902,7 +1902,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910249",
@@ -1913,7 +1913,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910250",
@@ -1924,7 +1924,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875353",
@@ -1935,7 +1935,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N132",
@@ -1946,7 +1946,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N133",
@@ -1957,7 +1957,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875355",
@@ -1968,7 +1968,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N134",
@@ -1979,7 +1979,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874793",
@@ -1990,7 +1990,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882747",
@@ -2001,7 +2001,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879183",
@@ -2012,7 +2012,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874770",
@@ -2023,7 +2023,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874830",
@@ -2034,7 +2034,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882749",
@@ -2045,7 +2045,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885353",
@@ -2056,7 +2056,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879180",
@@ -2067,7 +2067,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875020",
@@ -2078,7 +2078,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882751",
@@ -2089,7 +2089,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882752",
@@ -2100,7 +2100,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875000",
@@ -2111,7 +2111,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882755",
@@ -2122,7 +2122,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885349",
@@ -2133,7 +2133,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910251",
@@ -2144,7 +2144,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910252",
@@ -2155,7 +2155,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910253",
@@ -2166,7 +2166,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910254",
@@ -2177,7 +2177,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910255",
@@ -2188,7 +2188,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910256",
@@ -2199,7 +2199,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910257",
@@ -2210,7 +2210,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910258",
@@ -2221,7 +2221,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875352",
@@ -2232,7 +2232,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N135",
@@ -2243,7 +2243,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882756",
@@ -2254,7 +2254,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885400",
@@ -2265,7 +2265,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910259",
@@ -2276,7 +2276,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910260",
@@ -2287,7 +2287,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910261",
@@ -2298,7 +2298,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910262",
@@ -2309,7 +2309,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910263",
@@ -2320,7 +2320,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910264",
@@ -2331,7 +2331,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N136",
@@ -2342,7 +2342,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875099",
@@ -2353,7 +2353,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875126",
@@ -2364,7 +2364,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879169",
@@ -2375,7 +2375,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879174",
@@ -2386,7 +2386,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879176",
@@ -2397,7 +2397,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879177",
@@ -2408,7 +2408,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875034",
@@ -2419,7 +2419,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878727",
@@ -2430,7 +2430,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910265",
@@ -2441,7 +2441,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910266",
@@ -2452,7 +2452,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910267",
@@ -2463,7 +2463,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910268",
@@ -2474,7 +2474,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910269",
@@ -2485,7 +2485,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910270",
@@ -2496,7 +2496,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910271",
@@ -2507,7 +2507,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910272",
@@ -2518,7 +2518,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910273",
@@ -2529,7 +2529,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875354",
@@ -2540,7 +2540,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875358",
@@ -2551,7 +2551,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N137",
@@ -2562,7 +2562,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875070",
@@ -2573,7 +2573,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875033",
@@ -2584,7 +2584,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875087",
@@ -2595,7 +2595,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874843",
@@ -2606,7 +2606,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879172",
@@ -2617,7 +2617,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879173",
@@ -2628,7 +2628,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879175",
@@ -2639,7 +2639,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874778",
@@ -2650,7 +2650,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879171",
@@ -2661,7 +2661,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910274",
@@ -2672,7 +2672,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910275",
@@ -2683,7 +2683,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910276",
@@ -2694,7 +2694,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910277",
@@ -2705,7 +2705,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910278",
@@ -2716,7 +2716,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875357",
@@ -2727,7 +2727,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N138",
@@ -2738,7 +2738,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874999",
@@ -2749,7 +2749,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874787",
@@ -2760,7 +2760,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879170",
@@ -2771,7 +2771,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910279",
@@ -2782,7 +2782,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910280",
@@ -2793,7 +2793,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910281",
@@ -2804,7 +2804,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910282",
@@ -2815,7 +2815,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910283",
@@ -2826,7 +2826,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910284",
@@ -2837,7 +2837,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910285",
@@ -2848,7 +2848,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910286",
@@ -2859,7 +2859,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910287",
@@ -2870,7 +2870,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910288",
@@ -2881,7 +2881,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910289",
@@ -2892,7 +2892,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910290",
@@ -2903,7 +2903,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875360",
@@ -2914,7 +2914,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875359",
@@ -2925,7 +2925,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N139",
@@ -2936,7 +2936,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875502",
@@ -2947,7 +2947,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884691",
@@ -2958,7 +2958,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882742",
@@ -2969,7 +2969,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910291",
@@ -2980,7 +2980,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910292",
@@ -2991,7 +2991,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910293",
@@ -3002,7 +3002,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910294",
@@ -3013,7 +3013,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910295",
@@ -3024,7 +3024,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910296",
@@ -3035,7 +3035,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910297",
@@ -3046,7 +3046,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910298",
@@ -3057,7 +3057,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N140",
@@ -3068,7 +3068,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N141",
@@ -3079,7 +3079,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875361",
@@ -3090,7 +3090,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N142",
@@ -3101,7 +3101,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875348",
@@ -3112,7 +3112,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882744",
@@ -3123,7 +3123,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874794",
@@ -3134,7 +3134,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884683",
@@ -3145,7 +3145,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884685",
@@ -3156,7 +3156,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884688",
@@ -3167,7 +3167,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884689",
@@ -3178,7 +3178,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884690",
@@ -3189,7 +3189,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882743",
@@ -3200,7 +3200,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875501",
@@ -3211,7 +3211,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875089",
@@ -3222,7 +3222,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884687",
@@ -3233,7 +3233,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875500",
@@ -3244,7 +3244,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875499",
@@ -3255,7 +3255,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874997",
@@ -3266,7 +3266,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875498",
@@ -3277,7 +3277,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882739",
@@ -3288,7 +3288,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910299",
@@ -3299,7 +3299,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910300",
@@ -3310,7 +3310,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910301",
@@ -3321,7 +3321,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910302",
@@ -3332,7 +3332,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910303",
@@ -3343,7 +3343,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910304",
@@ -3354,7 +3354,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875364",
@@ -3365,7 +3365,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N143",
@@ -3376,7 +3376,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N144",
@@ -3387,7 +3387,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875362",
@@ -3398,7 +3398,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N145",
@@ -3409,7 +3409,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875497",
@@ -3420,7 +3420,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874805",
@@ -3431,7 +3431,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882746",
@@ -3442,7 +3442,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875495",
@@ -3453,7 +3453,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875496",
@@ -3464,7 +3464,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875046",
@@ -3475,7 +3475,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875079",
@@ -3486,7 +3486,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884684",
@@ -3497,7 +3497,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882737",
@@ -3508,7 +3508,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882741",
@@ -3519,7 +3519,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885342",
@@ -3530,7 +3530,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885347",
@@ -3541,7 +3541,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875494",
@@ -3552,7 +3552,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884686",
@@ -3563,7 +3563,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875015",
@@ -3574,7 +3574,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882745",
@@ -3585,7 +3585,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875035",
@@ -3596,7 +3596,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882740",
@@ -3607,7 +3607,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910305",
@@ -3618,7 +3618,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885341",
@@ -3629,7 +3629,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885344",
@@ -3640,7 +3640,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885345",
@@ -3651,7 +3651,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885348",
@@ -3662,7 +3662,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910306",
@@ -3673,7 +3673,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910307",
@@ -3684,7 +3684,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910308",
@@ -3695,7 +3695,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910309",
@@ -3706,7 +3706,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910310",
@@ -3717,7 +3717,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910311",
@@ -3728,7 +3728,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910312",
@@ -3739,7 +3739,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N146",
@@ -3750,7 +3750,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874854",
@@ -3761,7 +3761,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874835",
@@ -3772,7 +3772,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882738",
@@ -3783,7 +3783,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885343",
@@ -3794,7 +3794,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885346",
@@ -3805,7 +3805,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910313",
@@ -3816,7 +3816,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910314",
@@ -3827,7 +3827,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910316",
@@ -3838,7 +3838,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910315",
@@ -3849,7 +3849,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910317",
@@ -3860,7 +3860,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910318",
@@ -3871,7 +3871,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N147",
@@ -3882,7 +3882,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884681",
@@ -3893,7 +3893,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884676",
@@ -3904,7 +3904,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884678",
@@ -3915,7 +3915,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884679",
@@ -3926,7 +3926,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910319",
@@ -3937,7 +3937,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910320",
@@ -3948,7 +3948,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910321",
@@ -3959,7 +3959,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910322",
@@ -3970,7 +3970,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910323",
@@ -3981,7 +3981,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910324",
@@ -3992,7 +3992,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910326",
@@ -4003,7 +4003,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910325",
@@ -4014,7 +4014,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N148",
@@ -4025,7 +4025,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875394",
@@ -4036,7 +4036,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884674",
@@ -4047,7 +4047,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884677",
@@ -4058,7 +4058,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884680",
@@ -4069,7 +4069,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884682",
@@ -4080,7 +4080,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910327",
@@ -4091,7 +4091,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910328",
@@ -4102,7 +4102,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910329",
@@ -4113,7 +4113,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910330",
@@ -4124,7 +4124,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910331",
@@ -4135,7 +4135,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910332",
@@ -4146,7 +4146,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910333",
@@ -4157,7 +4157,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N149",
@@ -4168,7 +4168,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875369",
@@ -4179,7 +4179,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910334",
@@ -4190,7 +4190,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884675",
@@ -4201,7 +4201,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910335",
@@ -4212,7 +4212,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910336",
@@ -4223,7 +4223,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910337",
@@ -4234,7 +4234,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910338",
@@ -4245,7 +4245,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910339",
@@ -4256,7 +4256,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910340",
@@ -4267,7 +4267,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910341",
@@ -4278,7 +4278,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910342",
@@ -4289,7 +4289,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N150",
@@ -4300,7 +4300,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875397",
@@ -4311,7 +4311,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888213",
@@ -4322,7 +4322,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875129",
@@ -4333,7 +4333,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884672",
@@ -4344,7 +4344,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875030",
@@ -4355,7 +4355,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885334",
@@ -4366,7 +4366,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910343",
@@ -4377,7 +4377,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910344",
@@ -4388,7 +4388,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910345",
@@ -4399,7 +4399,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910346",
@@ -4410,7 +4410,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910347",
@@ -4421,7 +4421,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910348",
@@ -4432,7 +4432,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910349",
@@ -4443,7 +4443,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910350",
@@ -4454,7 +4454,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N151",
@@ -4465,7 +4465,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N152",
@@ -4476,7 +4476,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875395",
@@ -4487,7 +4487,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888210",
@@ -4498,7 +4498,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878724",
@@ -4509,7 +4509,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888361",
@@ -4520,7 +4520,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874846",
@@ -4531,7 +4531,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884665",
@@ -4542,7 +4542,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884667",
@@ -4553,7 +4553,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884668",
@@ -4564,7 +4564,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884671",
@@ -4575,7 +4575,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884673",
@@ -4586,7 +4586,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878721",
@@ -4597,7 +4597,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878722",
@@ -4608,7 +4608,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878723",
@@ -4619,7 +4619,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879166",
@@ -4630,7 +4630,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879167",
@@ -4641,7 +4641,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875676",
@@ -4652,7 +4652,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885333",
@@ -4663,7 +4663,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888360",
@@ -4674,7 +4674,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874796",
@@ -4685,7 +4685,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884669",
@@ -4696,7 +4696,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878725",
@@ -4707,7 +4707,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910351",
@@ -4718,7 +4718,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875491",
@@ -4729,7 +4729,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875446",
@@ -4740,7 +4740,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875493",
@@ -4751,7 +4751,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875092",
@@ -4762,7 +4762,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875489",
@@ -4773,7 +4773,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885335",
@@ -4784,7 +4784,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885339",
@@ -4795,7 +4795,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910352",
@@ -4806,7 +4806,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910353",
@@ -4817,7 +4817,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910354",
@@ -4828,7 +4828,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910355",
@@ -4839,7 +4839,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910356",
@@ -4850,7 +4850,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N153",
@@ -4861,7 +4861,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N154",
@@ -4872,7 +4872,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875363",
@@ -4883,7 +4883,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N155",
@@ -4894,7 +4894,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888208",
@@ -4905,7 +4905,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875490",
@@ -4916,7 +4916,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875048",
@@ -4927,7 +4927,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888207",
@@ -4938,7 +4938,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888211",
@@ -4949,7 +4949,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875488",
@@ -4960,7 +4960,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875492",
@@ -4971,7 +4971,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878726",
@@ -4982,7 +4982,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874818",
@@ -4993,7 +4993,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884666",
@@ -5004,7 +5004,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910357",
@@ -5015,7 +5015,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885336",
@@ -5026,7 +5026,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875447",
@@ -5037,7 +5037,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888209",
@@ -5048,7 +5048,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884670",
@@ -5059,7 +5059,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879165",
@@ -5070,7 +5070,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875010",
@@ -5081,7 +5081,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910358",
@@ -5092,7 +5092,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885332",
@@ -5103,7 +5103,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875059",
@@ -5114,7 +5114,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882727",
@@ -5125,7 +5125,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882728",
@@ -5136,7 +5136,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882729",
@@ -5147,7 +5147,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882730",
@@ -5158,7 +5158,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882731",
@@ -5169,7 +5169,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882732",
@@ -5180,7 +5180,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882733",
@@ -5191,7 +5191,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882734",
@@ -5202,7 +5202,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882735",
@@ -5213,7 +5213,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882736",
@@ -5224,7 +5224,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910359",
@@ -5235,7 +5235,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910360",
@@ -5246,7 +5246,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885337",
@@ -5257,7 +5257,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910361",
@@ -5268,7 +5268,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910362",
@@ -5279,7 +5279,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910363",
@@ -5290,7 +5290,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910364",
@@ -5301,7 +5301,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N156",
@@ -5312,7 +5312,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909473",
@@ -5323,7 +5323,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888212",
@@ -5334,7 +5334,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885338",
@@ -5345,7 +5345,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909474",
@@ -5356,7 +5356,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875132",
@@ -5367,7 +5367,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879168",
@@ -5378,7 +5378,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910365",
@@ -5389,7 +5389,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885331",
@@ -5400,7 +5400,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909475",
@@ -5411,7 +5411,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401909476",
@@ -5422,7 +5422,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910366",
@@ -5433,7 +5433,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910367",
@@ -5444,7 +5444,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N157",
@@ -5455,7 +5455,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915363",
@@ -5466,7 +5466,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915364",
@@ -5477,7 +5477,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915278",
@@ -5488,7 +5488,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915279",
@@ -5499,7 +5499,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915280",
@@ -5510,7 +5510,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915359",
@@ -5521,7 +5521,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915360",
@@ -5532,7 +5532,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915361",
@@ -5543,7 +5543,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915362",
@@ -5554,7 +5554,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910368",
@@ -5565,7 +5565,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910369",
@@ -5576,7 +5576,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910370",
@@ -5587,7 +5587,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910371",
@@ -5598,7 +5598,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910372",
@@ -5609,7 +5609,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910373",
@@ -5620,7 +5620,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910374",
@@ -5631,7 +5631,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875396",
@@ -5642,7 +5642,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875350",
@@ -5653,7 +5653,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N158",
@@ -5664,7 +5664,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915277",
@@ -5675,7 +5675,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915358",
@@ -5686,7 +5686,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915272",
@@ -5697,7 +5697,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915273",
@@ -5708,7 +5708,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915274",
@@ -5719,7 +5719,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915275",
@@ -5730,7 +5730,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915276",
@@ -5741,7 +5741,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915356",
@@ -5752,7 +5752,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:ucl:401915357",
@@ -5763,7 +5763,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910375",
@@ -5774,7 +5774,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910376",
@@ -5785,7 +5785,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910377",
@@ -5796,7 +5796,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910378",
@@ -5807,7 +5807,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910379",
@@ -5818,7 +5818,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910380",
@@ -5829,7 +5829,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910381",
@@ -5840,7 +5840,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910382",
@@ -5851,7 +5851,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910383",
@@ -5862,7 +5862,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910384",
@@ -5873,7 +5873,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875400",
@@ -5884,7 +5884,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N159",
@@ -5895,7 +5895,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915433",
@@ -5906,7 +5906,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915478",
@@ -5917,7 +5917,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915479",
@@ -5928,7 +5928,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915480",
@@ -5939,7 +5939,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915481",
@@ -5950,7 +5950,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915482",
@@ -5961,7 +5961,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915483",
@@ -5972,7 +5972,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915484",
@@ -5983,7 +5983,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915509",
@@ -5994,7 +5994,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915431",
@@ -6005,7 +6005,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915432",
@@ -6016,7 +6016,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915471",
@@ -6027,7 +6027,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915472",
@@ -6038,7 +6038,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915473",
@@ -6049,7 +6049,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915474",
@@ -6060,7 +6060,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915475",
@@ -6071,7 +6071,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915476",
@@ -6082,7 +6082,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:uel:401915477",
@@ -6093,7 +6093,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910385",
@@ -6104,7 +6104,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910386",
@@ -6115,7 +6115,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910387",
@@ -6126,7 +6126,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910388",
@@ -6137,7 +6137,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875367",
@@ -6148,7 +6148,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N160",
@@ -6159,7 +6159,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875402",
@@ -6170,7 +6170,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888095",
@@ -6181,7 +6181,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875673",
@@ -6192,7 +6192,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884658",
@@ -6203,7 +6203,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875024",
@@ -6214,7 +6214,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910389",
@@ -6225,7 +6225,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910390",
@@ -6236,7 +6236,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910391",
@@ -6247,7 +6247,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910392",
@@ -6258,7 +6258,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910393",
@@ -6269,7 +6269,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910394",
@@ -6280,7 +6280,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910395",
@@ -6291,7 +6291,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910396",
@@ -6302,7 +6302,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910397",
@@ -6313,7 +6313,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910398",
@@ -6324,7 +6324,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910399",
@@ -6335,7 +6335,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N161",
@@ -6346,7 +6346,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N162",
@@ -6357,7 +6357,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875366",
@@ -6368,7 +6368,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N163",
@@ -6379,7 +6379,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875384",
@@ -6390,7 +6390,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888205",
@@ -6401,7 +6401,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888358",
@@ -6412,7 +6412,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874790",
@@ -6423,7 +6423,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875022",
@@ -6434,7 +6434,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884656",
@@ -6445,7 +6445,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884657",
@@ -6456,7 +6456,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884660",
@@ -6467,7 +6467,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884664",
@@ -6478,7 +6478,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878719",
@@ -6489,7 +6489,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879161",
@@ -6500,7 +6500,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875675",
@@ -6511,7 +6511,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888204",
@@ -6522,7 +6522,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874856",
@@ -6533,7 +6533,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884659",
@@ -6544,7 +6544,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878720",
@@ -6555,7 +6555,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875672",
@@ -6566,7 +6566,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874824",
@@ -6577,7 +6577,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879164",
@@ -6588,7 +6588,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910400",
@@ -6599,7 +6599,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910401",
@@ -6610,7 +6610,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910402",
@@ -6621,7 +6621,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910403",
@@ -6632,7 +6632,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910404",
@@ -6643,7 +6643,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910405",
@@ -6654,7 +6654,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875368",
@@ -6665,7 +6665,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N164",
@@ -6676,7 +6676,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N165",
@@ -6687,7 +6687,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nbl:401875349",
@@ -6698,7 +6698,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N166",
@@ -6709,7 +6709,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888359",
@@ -6720,7 +6720,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875670",
@@ -6731,7 +6731,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875135",
@@ -6742,7 +6742,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888203",
@@ -6753,7 +6753,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888206",
@@ -6764,7 +6764,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875667",
@@ -6775,7 +6775,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878717",
@@ -6786,7 +6786,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879159",
@@ -6797,7 +6797,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879162",
@@ -6808,7 +6808,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401879163",
@@ -6819,7 +6819,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401874804",
@@ -6830,7 +6830,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884661",
@@ -6841,7 +6841,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:eredivisie:401875669",
@@ -6852,7 +6852,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:superlig:401888202",
@@ -6863,7 +6863,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884662",
@@ -6874,7 +6874,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:epl:401878718",
@@ -6885,7 +6885,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875061",
@@ -6896,7 +6896,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:bundesliga:401884663",
@@ -6907,7 +6907,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:seriea:401875012",
@@ -6918,7 +6918,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882717",
@@ -6929,7 +6929,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882718",
@@ -6940,7 +6940,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882719",
@@ -6951,7 +6951,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882720",
@@ -6962,7 +6962,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882721",
@@ -6973,7 +6973,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882722",
@@ -6984,7 +6984,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882723",
@@ -6995,7 +6995,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882724",
@@ -7006,7 +7006,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882725",
@@ -7017,7 +7017,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:laliga:401882726",
@@ -7028,7 +7028,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885322",
@@ -7039,7 +7039,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885323",
@@ -7050,7 +7050,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885324",
@@ -7061,7 +7061,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885325",
@@ -7072,7 +7072,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885326",
@@ -7083,7 +7083,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885327",
@@ -7094,7 +7094,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885328",
@@ -7105,7 +7105,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885329",
@@ -7116,7 +7116,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:primeira:401885330",
@@ -7127,7 +7127,7 @@
       "status": "scheduled",
       "time_tbd": true,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910406",
@@ -7138,7 +7138,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910407",
@@ -7149,7 +7149,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910408",
@@ -7160,7 +7160,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910409",
@@ -7171,7 +7171,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910410",
@@ -7182,7 +7182,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910411",
@@ -7193,7 +7193,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "espn:nba:401910412",
@@ -7204,7 +7204,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "ESPN",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N167",
@@ -7215,7 +7215,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N168",
@@ -7226,7 +7226,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N169",
@@ -7237,7 +7237,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N170",
@@ -7248,7 +7248,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N171",
@@ -7259,7 +7259,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N172",
@@ -7270,7 +7270,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N173",
@@ -7281,7 +7281,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N174",
@@ -7292,7 +7292,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N175",
@@ -7303,7 +7303,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N176",
@@ -7314,7 +7314,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N177",
@@ -7325,7 +7325,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N178",
@@ -7336,7 +7336,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N179",
@@ -7347,7 +7347,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N180",
@@ -7358,7 +7358,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N181",
@@ -7369,7 +7369,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N182",
@@ -7380,7 +7380,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N183",
@@ -7391,7 +7391,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N184",
@@ -7402,7 +7402,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N185",
@@ -7413,7 +7413,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N186",
@@ -7424,7 +7424,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N187",
@@ -7435,7 +7435,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N188",
@@ -7446,7 +7446,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N189",
@@ -7457,7 +7457,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N190",
@@ -7468,7 +7468,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N191",
@@ -7479,7 +7479,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N192",
@@ -7490,7 +7490,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N193",
@@ -7501,7 +7501,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N194",
@@ -7512,7 +7512,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N195",
@@ -7523,7 +7523,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N196",
@@ -7534,7 +7534,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N197",
@@ -7545,7 +7545,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N198",
@@ -7556,7 +7556,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N199",
@@ -7567,7 +7567,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N200",
@@ -7578,7 +7578,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N201",
@@ -7589,7 +7589,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N202",
@@ -7600,7 +7600,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N203",
@@ -7611,7 +7611,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N204",
@@ -7622,7 +7622,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N205",
@@ -7633,7 +7633,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N206",
@@ -7644,7 +7644,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N207",
@@ -7655,7 +7655,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N208",
@@ -7666,7 +7666,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N209",
@@ -7677,7 +7677,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N210",
@@ -7688,7 +7688,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N211",
@@ -7699,7 +7699,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N212",
@@ -7710,7 +7710,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N213",
@@ -7721,7 +7721,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N214",
@@ -7732,7 +7732,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N215",
@@ -7743,7 +7743,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N216",
@@ -7754,7 +7754,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N217",
@@ -7765,7 +7765,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N218",
@@ -7776,7 +7776,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N219",
@@ -7787,7 +7787,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N220",
@@ -7798,7 +7798,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N221",
@@ -7809,7 +7809,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N222",
@@ -7820,7 +7820,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N223",
@@ -7831,7 +7831,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N224",
@@ -7842,7 +7842,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N225",
@@ -7853,7 +7853,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N226",
@@ -7864,7 +7864,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N227",
@@ -7875,7 +7875,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N228",
@@ -7886,7 +7886,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N229",
@@ -7897,7 +7897,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N230",
@@ -7908,7 +7908,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N231",
@@ -7919,7 +7919,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N232",
@@ -7930,7 +7930,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N233",
@@ -7941,7 +7941,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N234",
@@ -7952,7 +7952,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N235",
@@ -7963,7 +7963,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N236",
@@ -7974,7 +7974,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N237",
@@ -7985,7 +7985,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N238",
@@ -7996,7 +7996,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N239",
@@ -8007,7 +8007,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N240",
@@ -8018,7 +8018,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N241",
@@ -8029,7 +8029,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N242",
@@ -8040,7 +8040,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N243",
@@ -8051,7 +8051,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N244",
@@ -8062,7 +8062,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N245",
@@ -8073,7 +8073,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N246",
@@ -8084,7 +8084,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N247",
@@ -8095,7 +8095,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N248",
@@ -8106,7 +8106,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N249",
@@ -8117,7 +8117,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N250",
@@ -8128,7 +8128,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N251",
@@ -8139,7 +8139,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N252",
@@ -8150,7 +8150,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N253",
@@ -8161,7 +8161,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N254",
@@ -8172,7 +8172,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N255",
@@ -8183,7 +8183,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N256",
@@ -8194,7 +8194,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N257",
@@ -8205,7 +8205,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N258",
@@ -8216,7 +8216,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N259",
@@ -8227,7 +8227,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N260",
@@ -8238,7 +8238,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N261",
@@ -8249,7 +8249,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N262",
@@ -8260,7 +8260,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N263",
@@ -8271,7 +8271,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N264",
@@ -8282,7 +8282,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N265",
@@ -8293,7 +8293,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N266",
@@ -8304,7 +8304,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N267",
@@ -8315,7 +8315,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N268",
@@ -8326,7 +8326,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N269",
@@ -8337,7 +8337,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     },
     {
       "id": "kbl:S49G01N270",
@@ -8348,7 +8348,7 @@
       "status": "scheduled",
       "time_tbd": false,
       "source": "KBL official website (public endpoint)",
-      "last_seen": "2026-12-25T01:13:48Z"
+      "last_seen": "2026-12-25T07:17:13Z"
     }
   ],
   "coverage": {
@@ -8497,9 +8497,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 59,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 59,
       "latest_fixture": "2027-01-24"
     },
@@ -8648,9 +8648,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 49,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 49,
       "latest_fixture": "2027-01-25"
     },
@@ -8799,9 +8799,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 36,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 36,
       "latest_fixture": "2027-01-25"
     },
@@ -8950,9 +8950,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 17,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 17,
       "latest_fixture": "2027-01-24"
     },
@@ -9101,9 +9101,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 39,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 39,
       "latest_fixture": "2027-01-25"
     },
@@ -9252,9 +9252,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 40,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 40,
       "latest_fixture": "2027-01-25"
     },
@@ -9403,9 +9403,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 24,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 24,
       "latest_fixture": "2027-01-24"
     },
@@ -9554,9 +9554,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 18,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 18,
       "latest_fixture": "2027-01-21"
     },
@@ -9705,9 +9705,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 18,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 18,
       "latest_fixture": "2027-01-22"
     },
@@ -9856,7 +9856,7 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 0,
       "last_success": null,
       "stored": 0,
@@ -10007,9 +10007,9 @@
       ],
       "error_count": 1,
       "note": "Daily fallback; near-term window only. 2026-12-22: HTTP 400",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 253,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 253,
       "latest_fixture": "2027-01-25"
     },
@@ -10158,9 +10158,9 @@
       ],
       "error_count": 0,
       "note": "Response received; completeness not guaranteed",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 39,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 39,
       "latest_fixture": "2027-01-24"
     },
@@ -10169,7 +10169,7 @@
       "state": "source_pending",
       "source_url": "https://www.cbaleague.com/",
       "note": "Official HTML reachable; date markers: 0. Structured match parser not validated; no fixtures imported.",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 0,
       "last_success": null,
       "stored": 0,
@@ -10192,9 +10192,9 @@
       ],
       "error_count": 0,
       "note": "Public schedule received; completeness not guaranteed",
-      "checked_at": "2026-12-25T01:13:48Z",
+      "checked_at": "2026-12-25T07:17:13Z",
       "received": 159,
-      "last_success": "2026-12-25T01:13:48Z",
+      "last_success": "2026-12-25T07:17:13Z",
       "stored": 159,
       "latest_fixture": "2027-04-11"
     }
