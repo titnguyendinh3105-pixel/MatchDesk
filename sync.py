@@ -32,6 +32,7 @@ LEAGUES = [
     ("nbl","basketball","Úc","NBL","nbl"),
     ("cba","basketball","Trung Quốc","CBA",None),
     ("kbl","basketball","Hàn Quốc","KBL",None),
+    ("euroleague","basketball","Châu Âu","EuroLeague",None),
 ]
 
 def get(url, params=None):
@@ -241,10 +242,98 @@ def get_cba():
         note = "Official HTML unavailable: "+describe_error(e)+". No proxy or key used."
     return [], {"provider":"CBA official website", "state":"source_pending", "source_url":url, "note":note}
 
+def from_euroleague(x, season):
+    # Schema documented by SportsDataverse euroleague_games (MIT client).
+    # Use the UTC timestamp supplied by EuroLeague, never venue-local time
+    # without an offset. No credentials or third-party subscription.
+    ident = str(x.get("identifier") or "")
+    game_code = str(x.get("gameCode") or "")
+    if not re.fullmatch(r"[1-9]\d*", game_code):
+        raise ValueError("Invalid EuroLeague game code")
+    expected = season + "_" + game_code
+    if ident and ident != expected:
+        raise ValueError("Unexpected EuroLeague game identifier")
+    actual_season = (x.get("season") or {}).get("code")
+    if actual_season and actual_season != season:
+        raise ValueError("Unexpected EuroLeague season")
+    home = (x.get("local") or {}).get("club") or {}
+    away = (x.get("road") or {}).get("club") or {}
+    if home.get("isVirtual") or away.get("isVirtual"):
+        return None
+    if not home.get("code") or not away.get("code"):
+        return None
+    hn, an = home.get("name"), away.get("name")
+    if not isinstance(hn,str) or not isinstance(an,str) or not hn.strip() or not an.strip():
+        raise ValueError("Missing EuroLeague team name")
+    if x.get("confirmedDate") is False:
+        return None
+    raw = x.get("utcDate")
+    if not isinstance(raw,str) or not raw:
+        if x.get("confirmedDate") is True:
+            raise ValueError("Missing confirmed EuroLeague UTC date")
+        return None
+    t = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=UTC)  # utcDate is explicitly documented as UTC.
+    start = stamp(t.astimezone(UTC))
+    if not START <= vn_day(start) <= END:
+        return None
+    status = str(x.get("gameStatus") or "").lower()
+    if "cancel" in status: state = "cancelled"
+    elif "postpon" in status: state = "postponed"
+    elif "suspend" in status or "delay" in status: state = "delayed"
+    elif x.get("played") is True or status in ("result","final","finished"): state = "final"
+    elif status in ("live","inprogress","in_progress"): state = "live"
+    elif x.get("confirmedHour") is False: state = "tbd"
+    elif t >= NOW: state = "scheduled"
+    else: state = "unknown"
+    return {"id":"euroleague:"+expected, "league":"euroleague",
+            "home":hn.strip(), "away":an.strip(), "start":start,
+            "status":state, "time_tbd":x.get("confirmedHour") is not True,
+            "source":"EuroLeague Basketball (public schedule)"}
+
+def get_euroleague():
+    y = TODAY.year if TODAY.month >= 7 else TODAY.year - 1
+    season = "E" + str(y)
+    url = "https://api-live.euroleague.net/v2/competitions/E/seasons/"+season+"/games"
+    records, seen = [], set()
+    total, offset = None, 0
+    for _ in range(30):
+        body = get(url, {"limit":100,"offset":offset})
+        page = body.get("data")
+        count = body.get("total")
+        if not isinstance(page,list) or type(count) is not int or count < 0:
+            raise ValueError("Invalid EuroLeague schedule envelope")
+        if total is not None and count != total:
+            raise ValueError("EuroLeague pagination changed during fetch")
+        total = count
+        for x in page:
+            if not isinstance(x,dict):
+                raise ValueError("Invalid EuroLeague fixture")
+            gid = str(x.get("gameCode") or "")
+            if not gid or gid in seen:
+                raise ValueError("Duplicate or missing EuroLeague game code")
+            seen.add(gid)
+            r = from_euroleague(x, season)
+            if r is not None:
+                records.append(r)
+        offset += len(page)
+        if offset == total:
+            break
+        if not page or offset > total:
+            raise ValueError("Incomplete EuroLeague pagination")
+        time.sleep(1.1)
+    if offset != total:
+        raise ValueError("Incomplete EuroLeague season")
+    return records, {"provider":"EuroLeague Competition Engine (keyless)",
+                     "state":"ok", "season":season, "requested_from":str(START),
+                     "requested_to":str(END), "season_records":total,
+                     "note":"Season schedule received; excludes unconfirmed dates and unknown teams. Coverage limited to published fixtures."}
+
 def fetch_one(l):
     league,sport,_,_,slug = l
     try:
-        rows,meta = get_espn(league,sport,slug) if slug else (get_kbl() if league=="kbl" else get_cba())
+        rows,meta = get_espn(league,sport,slug) if slug else (get_kbl() if league=="kbl" else get_euroleague() if league=="euroleague" else get_cba())
         if meta["state"]=="ok" and not rows:
             meta["state"]="empty_unverified"
         return league,rows,meta
