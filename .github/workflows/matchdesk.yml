@@ -8,7 +8,7 @@ on:
       - site/index.html
       - .github/workflows/matchdesk.yml
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '2,17,32,47 * * * *'
   workflow_dispatch:
 
 permissions:
