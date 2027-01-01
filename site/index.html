@@ -135,7 +135,7 @@ footer{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
 </style></head>
 <body><main>
-<header><div class="logo" aria-hidden="true">M</div><div class="brand"><h1>MatchDesk <small>2.6.1</small></h1><small>F1.5 · B1.4 · Giờ Việt Nam (UTC+7)</small></div><button id="refresh">↻ Làm mới</button></header>
+<header><div class="logo" aria-hidden="true">M</div><div class="brand"><h1>MatchDesk <small>2.6.2</small></h1><small>F1.5 · B1.4 · Giờ Việt Nam (UTC+7)</small></div><button id="refresh">↻ Làm mới</button></header>
 <section class="sync-panel"><details class="sync-details"><summary><span class="dot" aria-hidden="true"></span><span id="syncStatus" role="status">Đang tải dữ liệu...</span><span>· Chi tiết</span></summary><div class="stats"><div class="stat"><small>Trận trong dữ liệu</small><b id="total">—</b></div><div class="stat"><small>Giải có lịch</small><b id="covered">—</b></div><div class="stat"><small>Lịch xa nhất</small><b id="latest">—</b></div></div></details><p id="warning" class="notice hidden"></p></section>
 <nav class="row tabs primary-nav" aria-label="Màn hình"><button class="active" data-tab="calendar"><span class="nav-icon" aria-hidden="true">▦</span><span>Lịch thi đấu</span></button><button data-tab="changes"><span class="nav-icon" aria-hidden="true">↺</span><span>Thay đổi <span id="changeCount"></span></span></button><button data-tab="coverage"><span class="nav-icon" aria-hidden="true">◎</span><span>Nguồn dữ liệu</span></button></nav>
 <section id="calendarTab">
@@ -146,13 +146,13 @@ footer{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6}
 <div class="row between day-heading"><h2 id="selectedDate"></h2><span id="dayCount" class="muted"></span></div><div id="matches"></div>
 </section>
 <section id="changesTab" class="hidden"><h2>Nhật ký thay đổi lịch</h2><div class="panel"><div id="changes"></div></div></section>
-<section id="coverageTab" class="hidden"><h2>Độ phủ 15 giải</h2><p class="muted">Ngày có dữ liệu gần nhất và thời điểm đồng bộ của từng giải. Không có trận trong file không đồng nghĩa với không có trận ngoài thực tế.</p><div id="coverage" class="coverage"></div></section>
+<section id="coverageTab" class="hidden"><h2>Độ phủ 14 giải</h2><p class="muted">Ngày có dữ liệu gần nhất và thời điểm đồng bộ của từng giải. Không có trận trong file không đồng nghĩa với không có trận ngoài thực tế.</p><div id="coverage" class="coverage"></div></section>
 <footer>Ứng dụng chỉ hiển thị lịch thi đấu. Dữ liệu từ các nhà cung cấp; kiểm tra thông tin với lịch chính thức của giải khi cần. GitHub kiểm tra lịch mỗi 15 phút theo lịch dự kiến (có thể chậm khi quá tải). Trạng thái trực tiếp: kiểm tra mỗi 1 phút khi app đang mở, nếu nguồn hỗ trợ. CBA đọc lịch iCal mỗi 15 phút. CBA/KBL kiểm tra trạng thái dự phòng từ SportScore; chỉ hiển thị hiệp và đồng hồ khi nguồn có dữ liệu xác nhận. <a href="https://sportscore.com/" target="_blank" rel="noopener noreferrer">Powered by SportScore</a>. <a href="https://github.com/titnguyendinh3105-pixel/MatchDesk/actions">Trạng thái đồng bộ trên GitHub</a>.</footer>
 </main>
 <script>
 'use strict';
 const leagues=[
-['epl','football','Anh','Premier League','🏴'],['seriea','football','Ý','Serie A','🇮🇹'],['bundesliga','football','Đức','Bundesliga','🇩🇪'],['superlig','football','Thổ Nhĩ Kỳ','Süper Lig','🇹🇷'],['primeira','football','Bồ Đào Nha','Primeira Liga','🇵🇹'],['laliga','football','Tây Ban Nha','La Liga','🇪🇸'],['eredivisie','football','Hà Lan','Eredivisie','🇳🇱'],['ucl','football','Châu Âu','C1 · Champions League','🇪🇺'],['uel','football','Châu Âu','C2 · Europa League','🇪🇺'],['uecl','football','Châu Âu','C3 · Conference League','🇪🇺'],['nba','basketball','Mỹ','NBA','🇺🇸'],['nbl','basketball','Úc','NBL','🇦🇺'],['cba','basketball','Trung Quốc','CBA','🇨🇳'],['kbl','basketball','Hàn Quốc','KBL','🇰🇷'],['euroleague','basketball','Châu Âu','EuroLeague','🇪🇺']
+['epl','football','Anh','Premier League','🏴'],['seriea','football','Ý','Serie A','🇮🇹'],['bundesliga','football','Đức','Bundesliga','🇩🇪'],['superlig','football','Thổ Nhĩ Kỳ','Süper Lig','🇹🇷'],['primeira','football','Bồ Đào Nha','Primeira Liga','🇵🇹'],['laliga','football','Tây Ban Nha','La Liga','🇪🇸'],['eredivisie','football','Hà Lan','Eredivisie','🇳🇱'],['ucl','football','Châu Âu','C1 · Champions League','🇪🇺'],['uel','football','Châu Âu','C2 · Europa League','🇪🇺'],['uecl','football','Châu Âu','C3 · Conference League','🇪🇺'],['nba','basketball','Mỹ','NBA','🇺🇸'],['nbl','basketball','Úc','NBL','🇦🇺'],['cba','basketball','Trung Quốc','CBA','🇨🇳'],['kbl','basketball','Hàn Quốc','KBL','🇰🇷']
 ].map(([id,sport,country,name,flag])=>({id,sport,country,name,flag}));
 const byId=Object.fromEntries(leagues.map(l=>[l.id,l]));
 const tz='Asia/Ho_Chi_Minh';
@@ -244,13 +244,6 @@ function parseKblLive(x){
  }
  if(String(x?.isStarted)==='0')return {state:'scheduled',label:'Chưa đấu'};
  return null;
-}
-function parseEuroLive(x){
- if(!x||typeof x!=='object')return null;
- const p=Object.fromEntries(Object.entries(x).map(([k,v])=>[k.toLowerCase().replace(/[^a-z]/g,''),v]));
- if(p.live!==true&&String(p.live).toLowerCase()!=='true')return null;
- const q=basketballPeriod(p.quarter),clock=remainingClock(p.remainingpartialtime);
- return q?{state:'live',label:q+(clock?' · còn '+clock:' · chưa có đồng hồ')}:null;
 }
 const LIVE_ESPN={epl:'eng.1',seriea:'ita.1',bundesliga:'ger.1',superlig:'tur.1',primeira:'por.1',laliga:'esp.1',eredivisie:'ned.1',ucl:'uefa.champions',uel:'uefa.europa',uecl:'uefa.europa.conf',nba:'nba',nbl:'nbl'};
 const liveCache=new Map(),liveBackoff=new Map();
@@ -389,12 +382,6 @@ async function refreshLive(){
     }
    }else if(m.league==='kbl'){
     const d=dateInZone(m.start,'Asia/Seoul');if(!kblDays.has(d))kblDays.set(d,new Map());kblDays.get(d).set(m.id,m);
-   }else if(m.league==='euroleague'){
-    const x=/^euroleague:(E\d{4})_(\d+)$/.exec(m.id);if(!x)continue;
-    tasks.push(async()=>{
-     const url='https://live.euroleague.net/api/Header?'+new URLSearchParams({seasoncode:x[1],gamecode:x[2]});
-     putLive(m,parseEuroLive(await liveJSON(url,'euroleague')),'EuroLeague Header');
-    });
    }
   }
   for(const [k,ids] of espnGroups){
@@ -495,7 +482,7 @@ let loading=false;
 async function load(){
  if(loading)return;loading=true;let b=$('refresh');b.disabled=true;let baseError='';
  try{
-  const main=async()=>{try{const r=await fetch('./data.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.matches)||!Array.isArray(d.changes)||!d.coverage)throw Error('Schema');baseData=d}catch(e){baseError=String(e.message||e)}};
+  const main=async()=>{try{const r=await fetch('./data.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.matches)||!Array.isArray(d.changes)||!d.coverage)throw Error('Schema');baseData={...d,leagues:Array.isArray(d.leagues)?d.leagues.filter(l=>Object.hasOwn(byId,l.id)):[],matches:d.matches.filter(m=>Object.hasOwn(byId,m.league)),changes:d.changes.filter(c=>Object.hasOwn(byId,c.league)),coverage:Object.fromEntries(Object.entries(d.coverage).filter(([id])=>Object.hasOwn(byId,id)))} }catch(e){baseError=String(e.message||e)}};
   const [,cba]=await Promise.all([main(),fetchCba()]);
   data={...baseData,matches:[...baseData.matches.filter(m=>m.league!=='cba'),...cba.matches].map(localizeFixture),coverage:{...baseData.coverage,cba:cba.coverage},changes:[...baseData.changes.filter(c=>c.league!=='cba'),...cba.changes].map(localizeChange).sort((a,b)=>a.at.localeCompare(b.at))};
   render();$('syncStatus').textContent=(baseData.generated_at?'GitHub: '+fmt(baseData.generated_at,{dateStyle:'short',timeStyle:'short'})+' (UTC+7)':'Chưa tải được lịch GitHub')+' · CBA: '+(cba.coverage.last_success?fmt(cba.coverage.last_success,{dateStyle:'short',timeStyle:'short'}):'chưa đọc được');
